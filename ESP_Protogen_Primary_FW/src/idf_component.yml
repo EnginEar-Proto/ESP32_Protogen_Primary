@@ -1,0 +1,2 @@
+dependencies:
+  espressif/apds9960: "^0.1.0"
